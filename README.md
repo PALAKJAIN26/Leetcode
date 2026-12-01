@@ -164,6 +164,7 @@
 | [0065-valid-number](https://github.com/PALAKJAIN26/Leetcode/tree/master/0065-valid-number) |
 | [0072-edit-distance](https://github.com/PALAKJAIN26/Leetcode/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/PALAKJAIN26/Leetcode/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/PALAKJAIN26/Leetcode/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/PALAKJAIN26/Leetcode/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/PALAKJAIN26/Leetcode/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/PALAKJAIN26/Leetcode/tree/master/0242-valid-anagram) |
@@ -254,6 +255,7 @@
 | [0062-unique-paths](https://github.com/PALAKJAIN26/Leetcode/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/PALAKJAIN26/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/PALAKJAIN26/Leetcode/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/PALAKJAIN26/Leetcode/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PALAKJAIN26/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/PALAKJAIN26/Leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/PALAKJAIN26/Leetcode/tree/master/0152-maximum-product-subarray) |
