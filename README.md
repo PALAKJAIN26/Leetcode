@@ -6,6 +6,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/PALAKJAIN26/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PALAKJAIN26/Leetcode/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/PALAKJAIN26/Leetcode/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/PALAKJAIN26/Leetcode/tree/master/0062-unique-paths) |
 | [0204-count-primes](https://github.com/PALAKJAIN26/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/PALAKJAIN26/Leetcode/tree/master/0263-ugly-number) |
@@ -166,6 +167,7 @@
 | [0020-valid-parentheses](https://github.com/PALAKJAIN26/Leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PALAKJAIN26/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/PALAKJAIN26/Leetcode/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/PALAKJAIN26/Leetcode/tree/master/0043-multiply-strings) |
 | [0065-valid-number](https://github.com/PALAKJAIN26/Leetcode/tree/master/0065-valid-number) |
 | [0071-simplify-path](https://github.com/PALAKJAIN26/Leetcode/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/PALAKJAIN26/Leetcode/tree/master/0072-edit-distance) |
@@ -283,6 +285,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/PALAKJAIN26/Leetcode/tree/master/0043-multiply-strings) |
 | [1929-concatenation-of-array](https://github.com/PALAKJAIN26/Leetcode/tree/master/1929-concatenation-of-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/PALAKJAIN26/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Prefix Sum
